@@ -1,0 +1,49 @@
+# --- Python Environments (The 38k files are likely here) ---
+venv_reels/
+__pycache__/
+*.py[cod]
+
+# --- CricClips Media Data ---
+venv_reels/
+downloads/
+old_downloads/
+MVP/data/
+MVP/downloads/
+songs/
+photo_repo/
+
+# --- Specific Media Files & Messy Filenames ---
+*.mp4
+*.mp3
+*.png
+*.jpg
+*.jpeg
+*.mov
+
+# --- OS Junk ---
+.DS_Store
+
+downloads/
+old_downloads/
+MVP/data/
+
+# Ignore Media Files (Crucial for CricClips)
+*.mp3
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
+
+# Ignore Python environment and cache
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Ignore OS specific files
+.DS_Store
+Thumbs.db

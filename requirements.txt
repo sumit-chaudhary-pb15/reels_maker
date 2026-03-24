@@ -1,0 +1,22 @@
+# YouTube Downloader V2 Requirements
+# Install with: pip install -r requirements.txt
+
+# Core library - yt-dlp (actively maintained fork of youtube-dl)
+yt-dlp>=2024.10.1
+
+# Optional: For audio conversion (recommended)
+ffmpeg-python>=0.2.0
+
+# Optional: For better progress display
+tqdm>=4.66.1
+
+# Optional: Enhanced CLI interface
+click>=8.1.7
+rich>=13.7.0
+
+streamlit
+
+# Note: You also need FFmpeg installed on your system for best results
+# macOS: brew install ffmpeg
+# Ubuntu/Debian: sudo apt-get install ffmpeg
+# Windows: Download from https://ffmpeg.org/download.html

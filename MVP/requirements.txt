@@ -1,0 +1,10 @@
+# CricReels Assembler — Python dependencies
+# Install inside your venv_reels:
+#   pip install -r requirements.txt
+
+streamlit>=1.35.0
+openai-whisper>=20231117
+stable-ts>=2.14.0          # better word-level alignment (optional but recommended)
+moviepy>=2.0.0
+Pillow>=10.0.0
+numpy>=1.24.0
